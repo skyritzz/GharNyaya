@@ -1,0 +1,1 @@
+{"scripts":{"dev":"next dev","build":"next build --webpack","start":"next start","test":"vitest run"},"dependencies":{"@types/node":"latest","@types/react":"latest","@types/react-dom":"latest","next":"latest","react":"latest","react-dom":"latest"},"devDependencies":{"typescript":"latest","tailwindcss":"latest","@tailwindcss/postcss":"latest","vitest":"latest"}}
